@@ -14,7 +14,7 @@ public class SachGiaoKhoa extends Sach {
     }
 
     @Override
-    public double thanhTien() {
+    public double tinhThanhTien() {
         if (tinhTrang.equalsIgnoreCase("moi")) {
             return soLuong * donGia;
         } else {
@@ -25,6 +25,6 @@ public class SachGiaoKhoa extends Sach {
     public void xuat() {
         super.xuatThongTin();
         System.out.println("Tinh trang: " + tinhTrang);
-        System.out.println("Thanh tien: " + thanhTien());
+        System.out.println("Thanh tien: " + tinhThanhTien());
     }
 }

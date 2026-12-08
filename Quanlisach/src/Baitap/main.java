@@ -51,11 +51,11 @@ public class main {
         double tongSTK = 0;
 
         for (SachGiaoKhoa s : dsSGK) {
-            tongSGK += s.thanhTien();
+            tongSGK += s.tinhThanhTien();
         }
 
         for (SachThamKhao s : dsSTK) {
-            tongSTK += s.thanhTien();
+            tongSTK += s.tinhThanhTien();
         }
 
         System.out.println("\nTong tien sach giao khoa: " + tongSGK);

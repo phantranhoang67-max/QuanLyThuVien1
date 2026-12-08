@@ -3,7 +3,7 @@ package Baitap;
 
 import java.util.Scanner;
 
-public abstract class Sach {
+public abstract class Sach implements IThanhTien {
     protected String maSach;
     protected String ngayNhap;
     protected double donGia;
@@ -35,5 +35,5 @@ public abstract class Sach {
         System.out.println("Nha xuat ban: " + nhaXuatBan);
     }
 
-    public abstract double thanhTien();
+    public abstract double tinhThanhTien();
 }
